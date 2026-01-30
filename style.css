@@ -1,0 +1,43 @@
+body {
+  margin: 0;
+  text-align: center;
+  font-family: "Arial Rounded MT Bold", Arial, sans-serif;
+  background: linear-gradient(180deg, #bde0fe, #a2d2ff);
+}
+
+h1 {
+  color: #ffb703;
+  text-shadow: 2px 2px #000;
+}
+
+canvas {
+  background: #000;
+  border: 4px solid #ffb703;
+  border-radius: 14px;
+  margin-top: 10px;
+}
+
+/* CONTROLES MÓVILES */
+.controls {
+  margin-top: 15px;
+}
+
+.controls button {
+  font-size: 24px;
+  padding: 15px 22px;
+  margin: 6px;
+  border: none;
+  border-radius: 14px;
+  background: #f4d03f;
+  box-shadow: 0 4px #d4ac0d;
+}
+
+.controls button:active {
+  transform: translateY(4px);
+  box-shadow: none;
+}
+
+.side-buttons {
+  display: flex;
+  justify-content: center;
+}

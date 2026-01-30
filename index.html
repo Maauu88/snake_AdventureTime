@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Snake Adventure Time PWA</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffb703" />
+
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>Adventure Time!!</h1>
+
+    <canvas id="game" width="300" height="300"></canvas>
+
+    <p>Puntaje: <span id="score">0</span></p>
+
+    <!-- CONTROLES MÓVILES -->
+    <div class="controls">
+      <button id="up">⬆️</button>
+      <div class="side-buttons">
+        <button id="left">⬅️</button>
+        <button id="right">➡️</button>
+      </div>
+      <button id="down">⬇️</button>
+    </div>
+
+    <script src="game.js"></script>
+
+    <script>
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker
+          .register("service-worker.js")
+          .then(() => console.log("Service Worker registrado"))
+          .catch((err) => console.error("SW error:", err));
+      }
+    </script>
+  </body>
+</html>
