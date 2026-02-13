@@ -7,7 +7,7 @@ const canvasSize = canvas.width;
 
 // ===== IMÁGENES =====
 const background = new Image();
-background.src = "images/adventureTime3.jpg";
+background.src = "images/adventureTime2.jpg";
 
 const muffinImg = new Image();
 muffinImg.src = "images/icons8-muffin-20.png";
@@ -88,7 +88,7 @@ function collision(head) {
 }
 
 function resetGame() {
-  alert(`Game Over 🌈\nPuntaje: ${score}`);
+  alert(`Game Over \nPuntaje: ${score}`);
   snake = [{ x: 150, y: 150 }];
   dx = box;
   dy = 0;

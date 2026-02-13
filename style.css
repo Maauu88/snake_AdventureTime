@@ -2,11 +2,11 @@ body {
   margin: 0;
   text-align: center;
   font-family: "Arial Rounded MT Bold", Arial, sans-serif;
-  background: linear-gradient(180deg, #bde0fe, #a2d2ff);
+  background: linear-gradient(180deg, #04f510, #2185e2);
 }
 
 h1 {
-  color: #ffb703;
+  color: #03ff89;
   text-shadow: 2px 2px #000;
 }
 
